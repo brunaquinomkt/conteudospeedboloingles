@@ -150,6 +150,21 @@ const Bloco = ({linhas, pos = 'topo', align = 'center', caixa, delays}) => {
   );
 };
 
+
+// ---------- Capa (still 1080x1920; textos dentro da área segura 3:4 do grid) ----------
+export const Capa = ({foto, blocos: bl}) => (
+  <AbsoluteFill style={{background: COR.marrom}}>
+    <style>{fontes}</style>
+    <img src={staticFile(foto)} style={{width: '100%', height: '100%', objectFit: 'cover'}} />
+    <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(35,15,10,.5) 0%, rgba(0,0,0,0) 30%, rgba(0,0,0,0) 62%, rgba(35,15,10,.45) 100%)'}} />
+    <AbsoluteFill style={{
+      opacity: 0.08, mixBlendMode: 'overlay',
+      backgroundImage: `url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='300'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9'/></filter><rect width='300' height='300' filter='url(%23n)'/></svg>")`,
+    }} />
+    {bl.map((b, i) => <Bloco key={i} {...b} delays={b.linhas.map(() => 0)} />)}
+  </AbsoluteFill>
+);
+
 // ---------- Composição ----------
 export const Edicao = ({video, words, keywords, blocos: bl, semLegenda}) => {
   const {fps} = useVideoConfig();
@@ -182,4 +197,9 @@ const Root = () => (
     calculateMetadata={({props}) => ({durationInFrames: props.duracao ? Math.ceil(props.duracao * 30) : 150})}
   />
 );
-registerRoot(Root);
+const Raiz = () => (<>
+  <Root />
+  <Composition id="Capa" component={Capa} fps={30} width={1080} height={1920} durationInFrames={120}
+    defaultProps={{foto: 'capa-foto.png', blocos: []}} />
+</>);
+registerRoot(Raiz);

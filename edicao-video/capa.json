@@ -1,0 +1,11 @@
+{"foto": "capa-foto.png", "blocos": [
+  {"pos": 250, "linhas": [
+    {"segs": [{"t": "PROGRESSIVA · LUZES · BOTOX", "s": "caps"}]},
+    {"segs": [{"t": "cabelo ", "s": "serif"}, {"t": "fino", "s": "serifI"}]},
+    {"segs": [{"t": "& ", "s": "serif"}, {"t": "ressecado?", "s": "serifI"}]}
+  ]},
+  {"pos": 1330, "align": "right", "caixa": "#6E1F2F", "linhas": [
+    {"segs": [{"t": "sim, tem", "s": "sansB"}]},
+    {"segs": [{"t": "solução", "s": "serifI"}]}
+  ]}
+]}
