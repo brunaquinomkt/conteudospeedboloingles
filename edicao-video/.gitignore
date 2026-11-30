@@ -1,7 +1,9 @@
 node_modules
+.cache
 out/*
-!out/previa-estilo.*
+
 public/video*
 public/*.mp4
 public/*.mov
-.cache
+public/*.MOV
+public/sons/trilha_seca.wav

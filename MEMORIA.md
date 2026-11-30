@@ -96,9 +96,13 @@ e acesse `http://localhost:8000`.
 
 ## Edição de vídeo (pasta `edicao-video/`)
 Modelo em Remotion para Reels/TikTok (1080×1920, 30 fps), em `edicao-video/src/index.jsx`.
-- Preferências: formato 9:16; palavras-chave com efeito "pop" (pílula vinho, maiúsculas, leve rotação);
-  paleta vinho `#6E1F2F`, marrom `#5B3A29`, creme `#F6EDE3`, nude `#E8D3C0`; trilha suave de "beleza".
-- Títulos: caixa em degradê vinho→marrom, Poppins ExtraBold + subtítulo em Mrs Saint Delafield.
-- Legendas: blocos de até 3 palavras, sincronizadas palavra a palavra (transcrição com faster-whisper).
+- Preferências: formato 9:16; palavras-chave com efeito "pop"; paleta vinho `#6E1F2F`, marrom `#4A2C1F`,
+  creme `#F4ECE1`; trilha suave de "beleza".
+- Estilo tipográfico editorial (referências enviadas: @amandareboucas.psi, @millaazeved, Ariela Santana):
+  serifa condensada Instrument Serif (romano + itálico) para destaques, Inter fina para texto de apoio,
+  Mrs Saint Delafield (script) como acento, selos marrom/vinho com borda tracejada, granulado sutil.
+- Legendas: Inter 600 creme; palavras-chave crescem em serifa itálica com "pop".
+- Fluxo: `roteiro.py` (títulos, palavras-chave, efeitos) → `props.json`/`sfx.json`; render Remotion;
+  `audio.py <bruto> out/audio.wav` gera trilha + efeitos e mixa com a voz (-14 LUFS, ducking).
 - Renderizar: `npx remotion render src/index.jsx Edicao out/video.mp4 --props=props.json --browser-executable=/opt/pw-browsers/chromium`
 - Vídeos brutos e renders não vão para o git (ver `edicao-video/.gitignore`).

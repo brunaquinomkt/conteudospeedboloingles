@@ -1,0 +1,132 @@
+[
+ {
+  "file": "whoosh",
+  "at": 0.0,
+  "vol": 0.35
+ },
+ {
+  "file": "whoosh",
+  "at": 7.9,
+  "vol": 0.35
+ },
+ {
+  "file": "pop",
+  "at": 8.54,
+  "vol": 0.5
+ },
+ {
+  "file": "whoosh",
+  "at": 9.2,
+  "vol": 0.35
+ },
+ {
+  "file": "whoosh",
+  "at": 19.74,
+  "vol": 0.35
+ },
+ {
+  "file": "whoosh",
+  "at": 27.3,
+  "vol": 0.35
+ },
+ {
+  "file": "whoosh",
+  "at": 31.3,
+  "vol": 0.35
+ },
+ {
+  "file": "pop",
+  "at": 32.28,
+  "vol": 0.5
+ },
+ {
+  "file": "whoosh",
+  "at": 35.1,
+  "vol": 0.35
+ },
+ {
+  "file": "pop",
+  "at": 36.38,
+  "vol": 0.5
+ },
+ {
+  "file": "whoosh",
+  "at": 43.96,
+  "vol": 0.35
+ },
+ {
+  "file": "pop",
+  "at": 45.2,
+  "vol": 0.5
+ },
+ {
+  "file": "whoosh",
+  "at": 52.7,
+  "vol": 0.35
+ },
+ {
+  "file": "pop",
+  "at": 55.64,
+  "vol": 0.5
+ },
+ {
+  "file": "whoosh",
+  "at": 56.7,
+  "vol": 0.35
+ },
+ {
+  "file": "pop",
+  "at": 60.5,
+  "vol": 0.5
+ },
+ {
+  "file": "whoosh",
+  "at": 63.8,
+  "vol": 0.35
+ },
+ {
+  "file": "pop",
+  "at": 66.54,
+  "vol": 0.5
+ },
+ {
+  "file": "whoosh",
+  "at": 68.2,
+  "vol": 0.35
+ },
+ {
+  "file": "pop",
+  "at": 68.7,
+  "vol": 0.5
+ },
+ {
+  "file": "whoosh",
+  "at": 70.5,
+  "vol": 0.35
+ },
+ {
+  "file": "pop",
+  "at": 71.68,
+  "vol": 0.5
+ },
+ {
+  "file": "brilho",
+  "at": 8.54,
+  "vol": 0.45
+ },
+ {
+  "file": "brilho",
+  "at": 60.4,
+  "vol": 0.45
+ },
+ {
+  "file": "ding",
+  "at": 68.5,
+  "vol": 0.4
+ },
+ {
+  "file": "brilho",
+  "at": 71.68,
+  "vol": 0.4
+ }
+]

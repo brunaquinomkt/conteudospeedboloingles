@@ -1,0 +1,1673 @@
+{
+ "video": "video.mp4",
+ "duracao": 73.63,
+ "words": [
+  {
+   "w": "Você",
+   "start": 0.0,
+   "end": 0.4
+  },
+  {
+   "w": "fez",
+   "start": 0.4,
+   "end": 0.72
+  },
+  {
+   "w": "progressiva,",
+   "start": 0.72,
+   "end": 1.44
+  },
+  {
+   "w": "luzes",
+   "start": 1.68,
+   "end": 1.96
+  },
+  {
+   "w": "e",
+   "start": 1.96,
+   "end": 2.02
+  },
+  {
+   "w": "botox",
+   "start": 2.02,
+   "end": 2.46
+  },
+  {
+   "w": "no",
+   "start": 2.46,
+   "end": 2.54
+  },
+  {
+   "w": "cabelo",
+   "start": 2.54,
+   "end": 2.82
+  },
+  {
+   "w": "e",
+   "start": 2.82,
+   "end": 2.96
+  },
+  {
+   "w": "agora",
+   "start": 2.96,
+   "end": 3.14
+  },
+  {
+   "w": "ele",
+   "start": 3.14,
+   "end": 3.4
+  },
+  {
+   "w": "está",
+   "start": 3.4,
+   "end": 3.58
+  },
+  {
+   "w": "fino,",
+   "start": 3.58,
+   "end": 3.92
+  },
+  {
+   "w": "ralo,",
+   "start": 4.2,
+   "end": 4.4
+  },
+  {
+   "w": "quebradiço",
+   "start": 4.58,
+   "end": 5.02
+  },
+  {
+   "w": "e",
+   "start": 5.02,
+   "end": 5.16
+  },
+  {
+   "w": "ressecado?",
+   "start": 5.16,
+   "end": 5.72
+  },
+  {
+   "w": "Isso",
+   "start": 5.78,
+   "end": 5.98
+  },
+  {
+   "w": "acontece",
+   "start": 5.98,
+   "end": 6.4
+  },
+  {
+   "w": "com",
+   "start": 6.4,
+   "end": 6.62
+  },
+  {
+   "w": "bastante",
+   "start": 6.62,
+   "end": 7.0
+  },
+  {
+   "w": "frequência",
+   "start": 7.0,
+   "end": 7.56
+  },
+  {
+   "w": "e,",
+   "start": 7.56,
+   "end": 7.82
+  },
+  {
+   "w": "sim,",
+   "start": 8.0,
+   "end": 8.18
+  },
+  {
+   "w": "tem",
+   "start": 8.32,
+   "end": 8.54
+  },
+  {
+   "w": "solução.",
+   "start": 8.54,
+   "end": 9.02
+  },
+  {
+   "w": "Cabelos",
+   "start": 9.18,
+   "end": 9.4
+  },
+  {
+   "w": "que",
+   "start": 9.4,
+   "end": 9.66
+  },
+  {
+   "w": "passam",
+   "start": 9.66,
+   "end": 9.88
+  },
+  {
+   "w": "por",
+   "start": 9.88,
+   "end": 10.18
+  },
+  {
+   "w": "procedimentos",
+   "start": 10.18,
+   "end": 10.72
+  },
+  {
+   "w": "químicos",
+   "start": 10.72,
+   "end": 11.24
+  },
+  {
+   "w": "geralmente",
+   "start": 11.24,
+   "end": 11.8
+  },
+  {
+   "w": "precisam",
+   "start": 11.8,
+   "end": 12.18
+  },
+  {
+   "w": "de",
+   "start": 12.18,
+   "end": 12.4
+  },
+  {
+   "w": "mais",
+   "start": 12.4,
+   "end": 12.56
+  },
+  {
+   "w": "reposição",
+   "start": 12.56,
+   "end": 13.04
+  },
+  {
+   "w": "de",
+   "start": 13.04,
+   "end": 13.28
+  },
+  {
+   "w": "massa",
+   "start": 13.28,
+   "end": 13.44
+  },
+  {
+   "w": "do",
+   "start": 13.44,
+   "end": 13.66
+  },
+  {
+   "w": "que",
+   "start": 13.66,
+   "end": 13.72
+  },
+  {
+   "w": "os",
+   "start": 13.72,
+   "end": 13.92
+  },
+  {
+   "w": "cabelos",
+   "start": 13.92,
+   "end": 14.28
+  },
+  {
+   "w": "naturais.",
+   "start": 14.28,
+   "end": 14.72
+  },
+  {
+   "w": "Isso",
+   "start": 14.76,
+   "end": 15.0
+  },
+  {
+   "w": "porque",
+   "start": 15.0,
+   "end": 15.24
+  },
+  {
+   "w": "durante",
+   "start": 15.24,
+   "end": 15.58
+  },
+  {
+   "w": "os",
+   "start": 15.58,
+   "end": 15.78
+  },
+  {
+   "w": "procedimentos",
+   "start": 15.78,
+   "end": 16.28
+  },
+  {
+   "w": "a",
+   "start": 16.28,
+   "end": 16.58
+  },
+  {
+   "w": "estrutura",
+   "start": 16.58,
+   "end": 16.96
+  },
+  {
+   "w": "da",
+   "start": 16.96,
+   "end": 17.26
+  },
+  {
+   "w": "fibra",
+   "start": 17.26,
+   "end": 17.52
+  },
+  {
+   "w": "capilar",
+   "start": 17.52,
+   "end": 17.92
+  },
+  {
+   "w": "pode",
+   "start": 17.92,
+   "end": 18.16
+  },
+  {
+   "w": "ser",
+   "start": 18.16,
+   "end": 18.38
+  },
+  {
+   "w": "comprometida,",
+   "start": 18.38,
+   "end": 19.0
+  },
+  {
+   "w": "favorecendo",
+   "start": 19.14,
+   "end": 19.58
+  },
+  {
+   "w": "a",
+   "start": 19.58,
+   "end": 19.74
+  },
+  {
+   "w": "perda",
+   "start": 19.74,
+   "end": 20.06
+  },
+  {
+   "w": "de",
+   "start": 20.06,
+   "end": 20.32
+  },
+  {
+   "w": "proteínas",
+   "start": 20.32,
+   "end": 20.78
+  },
+  {
+   "w": "e",
+   "start": 20.78,
+   "end": 20.92
+  },
+  {
+   "w": "lipídios",
+   "start": 20.92,
+   "end": 21.26
+  },
+  {
+   "w": "que",
+   "start": 21.26,
+   "end": 21.38
+  },
+  {
+   "w": "são",
+   "start": 21.38,
+   "end": 21.66
+  },
+  {
+   "w": "essenciais",
+   "start": 21.66,
+   "end": 22.24
+  },
+  {
+   "w": "para",
+   "start": 22.24,
+   "end": 22.48
+  },
+  {
+   "w": "resistência,",
+   "start": 22.48,
+   "end": 23.14
+  },
+  {
+   "w": "elasticidade",
+   "start": 23.22,
+   "end": 23.86
+  },
+  {
+   "w": "e",
+   "start": 23.86,
+   "end": 24.08
+  },
+  {
+   "w": "proteção",
+   "start": 24.08,
+   "end": 24.36
+  },
+  {
+   "w": "dos",
+   "start": 24.36,
+   "end": 24.58
+  },
+  {
+   "w": "fios.",
+   "start": 24.58,
+   "end": 24.82
+  },
+  {
+   "w": "É",
+   "start": 24.82,
+   "end": 25.04
+  },
+  {
+   "w": "justamente",
+   "start": 25.04,
+   "end": 25.58
+  },
+  {
+   "w": "por",
+   "start": 25.58,
+   "end": 25.88
+  },
+  {
+   "w": "isso",
+   "start": 25.88,
+   "end": 26.02
+  },
+  {
+   "w": "que,",
+   "start": 26.02,
+   "end": 26.12
+  },
+  {
+   "w": "com",
+   "start": 26.2,
+   "end": 26.38
+  },
+  {
+   "w": "o",
+   "start": 26.38,
+   "end": 26.38
+  },
+  {
+   "w": "tempo,",
+   "start": 26.38,
+   "end": 26.6
+  },
+  {
+   "w": "você",
+   "start": 26.7,
+   "end": 26.86
+  },
+  {
+   "w": "pode",
+   "start": 26.86,
+   "end": 27.08
+  },
+  {
+   "w": "perceber",
+   "start": 27.08,
+   "end": 27.46
+  },
+  {
+   "w": "que",
+   "start": 27.46,
+   "end": 27.62
+  },
+  {
+   "w": "seu",
+   "start": 27.62,
+   "end": 27.74
+  },
+  {
+   "w": "cabelo",
+   "start": 27.74,
+   "end": 28.0
+  },
+  {
+   "w": "pode",
+   "start": 28.0,
+   "end": 28.22
+  },
+  {
+   "w": "estar",
+   "start": 28.22,
+   "end": 28.38
+  },
+  {
+   "w": "ficando",
+   "start": 28.38,
+   "end": 28.72
+  },
+  {
+   "w": "cada",
+   "start": 28.72,
+   "end": 28.94
+  },
+  {
+   "w": "vez",
+   "start": 28.94,
+   "end": 29.18
+  },
+  {
+   "w": "mais",
+   "start": 29.18,
+   "end": 29.56
+  },
+  {
+   "w": "fino,",
+   "start": 29.56,
+   "end": 29.8
+  },
+  {
+   "w": "ralo",
+   "start": 30.02,
+   "end": 30.2
+  },
+  {
+   "w": "ou",
+   "start": 30.2,
+   "end": 30.36
+  },
+  {
+   "w": "ressecado.",
+   "start": 30.36,
+   "end": 30.98
+  },
+  {
+   "w": "Principalmente",
+   "start": 31.28,
+   "end": 31.74
+  },
+  {
+   "w": "nas",
+   "start": 31.74,
+   "end": 31.94
+  },
+  {
+   "w": "nossas",
+   "start": 31.94,
+   "end": 32.28
+  },
+  {
+   "w": "pontas,",
+   "start": 32.28,
+   "end": 32.62
+  },
+  {
+   "w": "já",
+   "start": 32.64,
+   "end": 32.76
+  },
+  {
+   "w": "que",
+   "start": 32.76,
+   "end": 32.98
+  },
+  {
+   "w": "passaram",
+   "start": 32.98,
+   "end": 33.28
+  },
+  {
+   "w": "por",
+   "start": 33.28,
+   "end": 33.58
+  },
+  {
+   "w": "vários",
+   "start": 33.58,
+   "end": 33.94
+  },
+  {
+   "w": "processos",
+   "start": 33.94,
+   "end": 34.48
+  },
+  {
+   "w": "químicos.",
+   "start": 34.48,
+   "end": 34.92
+  },
+  {
+   "w": "E",
+   "start": 35.12,
+   "end": 35.34
+  },
+  {
+   "w": "não",
+   "start": 35.34,
+   "end": 35.5
+  },
+  {
+   "w": "adianta",
+   "start": 35.5,
+   "end": 35.82
+  },
+  {
+   "w": "ficar",
+   "start": 35.82,
+   "end": 36.0
+  },
+  {
+   "w": "só",
+   "start": 36.0,
+   "end": 36.22
+  },
+  {
+   "w": "na",
+   "start": 36.22,
+   "end": 36.38
+  },
+  {
+   "w": "hidratação,",
+   "start": 36.38,
+   "end": 36.9
+  },
+  {
+   "w": "linda!",
+   "start": 37.02,
+   "end": 37.24
+  },
+  {
+   "w": "Então,",
+   "start": 37.28,
+   "end": 37.44
+  },
+  {
+   "w": "se",
+   "start": 37.44,
+   "end": 37.6
+  },
+  {
+   "w": "você",
+   "start": 37.6,
+   "end": 37.92
+  },
+  {
+   "w": "quer",
+   "start": 37.92,
+   "end": 38.08
+  },
+  {
+   "w": "um",
+   "start": 38.08,
+   "end": 38.34
+  },
+  {
+   "w": "cabelo",
+   "start": 38.34,
+   "end": 38.62
+  },
+  {
+   "w": "quimicamente",
+   "start": 38.62,
+   "end": 39.28
+  },
+  {
+   "w": "mais",
+   "start": 39.28,
+   "end": 39.72
+  },
+  {
+   "w": "encorpado,",
+   "start": 39.72,
+   "end": 40.38
+  },
+  {
+   "w": "tratado,",
+   "start": 40.58,
+   "end": 40.94
+  },
+  {
+   "w": "com",
+   "start": 41.02,
+   "end": 41.16
+  },
+  {
+   "w": "as",
+   "start": 41.16,
+   "end": 41.36
+  },
+  {
+   "w": "pontas",
+   "start": 41.36,
+   "end": 41.66
+  },
+  {
+   "w": "mais",
+   "start": 41.66,
+   "end": 42.06
+  },
+  {
+   "w": "cheias",
+   "start": 42.06,
+   "end": 42.54
+  },
+  {
+   "w": "e",
+   "start": 42.54,
+   "end": 42.8
+  },
+  {
+   "w": "lindo,",
+   "start": 42.8,
+   "end": 43.24
+  },
+  {
+   "w": "comece",
+   "start": 43.54,
+   "end": 43.78
+  },
+  {
+   "w": "a",
+   "start": 43.78,
+   "end": 43.96
+  },
+  {
+   "w": "incluir",
+   "start": 43.96,
+   "end": 44.28
+  },
+  {
+   "w": "a",
+   "start": 44.28,
+   "end": 44.46
+  },
+  {
+   "w": "máscara",
+   "start": 44.46,
+   "end": 44.82
+  },
+  {
+   "w": "Nutri",
+   "start": 44.82,
+   "end": 45.2
+  },
+  {
+   "w": "Reconstrução",
+   "start": 45.2,
+   "end": 45.8
+  },
+  {
+   "w": "durante",
+   "start": 45.8,
+   "end": 46.08
+  },
+  {
+   "w": "a",
+   "start": 46.08,
+   "end": 46.2
+  },
+  {
+   "w": "sua",
+   "start": 46.2,
+   "end": 46.32
+  },
+  {
+   "w": "rotina",
+   "start": 46.32,
+   "end": 46.62
+  },
+  {
+   "w": "capilar.",
+   "start": 46.62,
+   "end": 47.04
+  },
+  {
+   "w": "Essas",
+   "start": 47.18,
+   "end": 47.5
+  },
+  {
+   "w": "máscaras",
+   "start": 47.5,
+   "end": 47.92
+  },
+  {
+   "w": "são",
+   "start": 47.92,
+   "end": 48.12
+  },
+  {
+   "w": "voltadas",
+   "start": 48.12,
+   "end": 48.6
+  },
+  {
+   "w": "justamente",
+   "start": 48.6,
+   "end": 49.1
+  },
+  {
+   "w": "para",
+   "start": 49.1,
+   "end": 49.3
+  },
+  {
+   "w": "cabelos",
+   "start": 49.3,
+   "end": 49.74
+  },
+  {
+   "w": "danificados,",
+   "start": 49.74,
+   "end": 50.56
+  },
+  {
+   "w": "ajudando",
+   "start": 50.68,
+   "end": 51.04
+  },
+  {
+   "w": "na",
+   "start": 51.04,
+   "end": 51.2
+  },
+  {
+   "w": "maciez",
+   "start": 51.2,
+   "end": 51.7
+  },
+  {
+   "w": "e",
+   "start": 51.7,
+   "end": 51.84
+  },
+  {
+   "w": "aspecto",
+   "start": 51.84,
+   "end": 52.26
+  },
+  {
+   "w": "dos",
+   "start": 52.26,
+   "end": 52.5
+  },
+  {
+   "w": "fios.",
+   "start": 52.5,
+   "end": 52.66
+  },
+  {
+   "w": "Mas",
+   "start": 52.66,
+   "end": 52.88
+  },
+  {
+   "w": "não",
+   "start": 52.88,
+   "end": 53.1
+  },
+  {
+   "w": "basta",
+   "start": 53.1,
+   "end": 53.32
+  },
+  {
+   "w": "só",
+   "start": 53.32,
+   "end": 53.58
+  },
+  {
+   "w": "fazer",
+   "start": 53.58,
+   "end": 53.82
+  },
+  {
+   "w": "uma",
+   "start": 53.82,
+   "end": 54.08
+  },
+  {
+   "w": "vez",
+   "start": 54.08,
+   "end": 54.28
+  },
+  {
+   "w": "e",
+   "start": 54.28,
+   "end": 54.46
+  },
+  {
+   "w": "parar,",
+   "start": 54.46,
+   "end": 54.62
+  },
+  {
+   "w": "né,",
+   "start": 54.74,
+   "end": 54.82
+  },
+  {
+   "w": "linda?",
+   "start": 54.9,
+   "end": 55.06
+  },
+  {
+   "w": "Tem",
+   "start": 55.14,
+   "end": 55.22
+  },
+  {
+   "w": "que",
+   "start": 55.22,
+   "end": 55.4
+  },
+  {
+   "w": "ter",
+   "start": 55.4,
+   "end": 55.64
+  },
+  {
+   "w": "constância",
+   "start": 55.64,
+   "end": 56.04
+  },
+  {
+   "w": "no",
+   "start": 56.04,
+   "end": 56.22
+  },
+  {
+   "w": "tratamento.",
+   "start": 56.22,
+   "end": 56.58
+  },
+  {
+   "w": "E",
+   "start": 56.68,
+   "end": 56.78
+  },
+  {
+   "w": "já",
+   "start": 56.78,
+   "end": 56.9
+  },
+  {
+   "w": "quero",
+   "start": 56.9,
+   "end": 57.06
+  },
+  {
+   "w": "também",
+   "start": 57.06,
+   "end": 57.34
+  },
+  {
+   "w": "deixar",
+   "start": 57.34,
+   "end": 57.6
+  },
+  {
+   "w": "aqui",
+   "start": 57.6,
+   "end": 57.76
+  },
+  {
+   "w": "uma",
+   "start": 57.76,
+   "end": 57.94
+  },
+  {
+   "w": "indicação",
+   "start": 57.94,
+   "end": 58.32
+  },
+  {
+   "w": "para",
+   "start": 58.32,
+   "end": 58.56
+  },
+  {
+   "w": "vocês",
+   "start": 58.56,
+   "end": 58.84
+  },
+  {
+   "w": "de",
+   "start": 58.84,
+   "end": 59.04
+  },
+  {
+   "w": "máscara",
+   "start": 59.04,
+   "end": 59.42
+  },
+  {
+   "w": "capilar.",
+   "start": 59.42,
+   "end": 59.8
+  },
+  {
+   "w": "Essa",
+   "start": 59.9,
+   "end": 60.02
+  },
+  {
+   "w": "daqui",
+   "start": 60.02,
+   "end": 60.18
+  },
+  {
+   "w": "é",
+   "start": 60.18,
+   "end": 60.26
+  },
+  {
+   "w": "da",
+   "start": 60.26,
+   "end": 60.5
+  },
+  {
+   "w": "Serra",
+   "start": 60.5,
+   "end": 60.8
+  },
+  {
+   "w": "Minas,",
+   "start": 60.8,
+   "end": 60.98
+  },
+  {
+   "w": "que",
+   "start": 61.02,
+   "end": 61.1
+  },
+  {
+   "w": "eu",
+   "start": 61.1,
+   "end": 61.2
+  },
+  {
+   "w": "tenho",
+   "start": 61.2,
+   "end": 61.34
+  },
+  {
+   "w": "usado",
+   "start": 61.34,
+   "end": 61.84
+  },
+  {
+   "w": "muito.",
+   "start": 61.84,
+   "end": 62.28
+  },
+  {
+   "w": "Ela",
+   "start": 62.44,
+   "end": 62.62
+  },
+  {
+   "w": "é",
+   "start": 62.62,
+   "end": 62.92
+  },
+  {
+   "w": "maravilhosa.",
+   "start": 62.92,
+   "end": 63.62
+  },
+  {
+   "w": "Já",
+   "start": 63.74,
+   "end": 63.82
+  },
+  {
+   "w": "já",
+   "start": 63.82,
+   "end": 63.92
+  },
+  {
+   "w": "ela",
+   "start": 63.92,
+   "end": 64.2
+  },
+  {
+   "w": "acaba",
+   "start": 64.2,
+   "end": 64.42
+  },
+  {
+   "w": "de",
+   "start": 64.42,
+   "end": 64.66
+  },
+  {
+   "w": "tanto",
+   "start": 64.66,
+   "end": 64.88
+  },
+  {
+   "w": "que",
+   "start": 64.88,
+   "end": 65.06
+  },
+  {
+   "w": "eu",
+   "start": 65.06,
+   "end": 65.22
+  },
+  {
+   "w": "uso",
+   "start": 65.22,
+   "end": 65.34
+  },
+  {
+   "w": "e",
+   "start": 65.34,
+   "end": 65.48
+  },
+  {
+   "w": "o",
+   "start": 65.48,
+   "end": 65.62
+  },
+  {
+   "w": "cheiro",
+   "start": 65.62,
+   "end": 65.9
+  },
+  {
+   "w": "dela",
+   "start": 65.9,
+   "end": 66.14
+  },
+  {
+   "w": "é",
+   "start": 66.14,
+   "end": 66.54
+  },
+  {
+   "w": "incrível.",
+   "start": 66.54,
+   "end": 66.86
+  },
+  {
+   "w": "E",
+   "start": 66.96,
+   "end": 67.06
+  },
+  {
+   "w": "mais",
+   "start": 67.06,
+   "end": 67.18
+  },
+  {
+   "w": "um",
+   "start": 67.18,
+   "end": 67.38
+  },
+  {
+   "w": "benefício,",
+   "start": 67.38,
+   "end": 67.7
+  },
+  {
+   "w": "a",
+   "start": 67.74,
+   "end": 67.82
+  },
+  {
+   "w": "gente",
+   "start": 67.82,
+   "end": 67.96
+  },
+  {
+   "w": "também",
+   "start": 67.96,
+   "end": 68.32
+  },
+  {
+   "w": "tem",
+   "start": 68.32,
+   "end": 68.5
+  },
+  {
+   "w": "cupom",
+   "start": 68.5,
+   "end": 68.78
+  },
+  {
+   "w": "de",
+   "start": 68.78,
+   "end": 68.98
+  },
+  {
+   "w": "desconto",
+   "start": 68.98,
+   "end": 69.26
+  },
+  {
+   "w": "no",
+   "start": 69.26,
+   "end": 69.44
+  },
+  {
+   "w": "site",
+   "start": 69.44,
+   "end": 69.74
+  },
+  {
+   "w": "deles.",
+   "start": 69.74,
+   "end": 70.1
+  },
+  {
+   "w": "Até",
+   "start": 70.62,
+   "end": 70.78
+  },
+  {
+   "w": "a",
+   "start": 70.78,
+   "end": 70.92
+  },
+  {
+   "w": "próxima",
+   "start": 70.92,
+   "end": 71.18
+  },
+  {
+   "w": "dica,",
+   "start": 71.18,
+   "end": 71.54
+  },
+  {
+   "w": "divas,",
+   "start": 71.68,
+   "end": 71.88
+  },
+  {
+   "w": "e",
+   "start": 72.04,
+   "end": 72.2
+  },
+  {
+   "w": "vai",
+   "start": 72.2,
+   "end": 72.42
+  },
+  {
+   "w": "cuidar",
+   "start": 72.42,
+   "end": 72.8
+  },
+  {
+   "w": "desse",
+   "start": 72.8,
+   "end": 73.06
+  },
+  {
+   "w": "cabelo.",
+   "start": 73.06,
+   "end": 73.54
+  }
+ ],
+ "keywords": [
+  "fino",
+  "ralo",
+  "quebradiço",
+  "ressecado",
+  "solução",
+  "massa",
+  "proteínas",
+  "lipídios",
+  "pontas",
+  "hidratação",
+  "encorpado",
+  "Reconstrução",
+  "danificados",
+  "maciez",
+  "constância",
+  "maravilhosa",
+  "incrível",
+  "cupom"
+ ],
+ "blocos": [
+  {
+   "start": 0.0,
+   "end": 5.7,
+   "pos": "topo",
+   "linhas": [
+    {
+     "segs": [
+      {
+       "t": "progressiva, luzes, botox…",
+       "s": "sans"
+      }
+     ]
+    },
+    {
+     "segs": [
+      {
+       "t": "cabelo ",
+       "s": "serif"
+      },
+      {
+       "t": "fino",
+       "s": "serifI"
+      }
+     ]
+    },
+    {
+     "segs": [
+      {
+       "t": "& ressecado",
+       "s": "serif"
+      },
+      {
+       "t": "?",
+       "s": "serifI"
+      }
+     ]
+    }
+   ],
+   "delays": [
+    0.1,
+    3.58,
+    5.16
+   ]
+  },
+  {
+   "start": 7.9,
+   "end": 9.0,
+   "pos": "topo",
+   "caixa": "#4A2C1F",
+   "linhas": [
+    {
+     "segs": [
+      {
+       "t": "sim, tem",
+       "s": "sansB"
+      }
+     ]
+    },
+    {
+     "segs": [
+      {
+       "t": "solução",
+       "s": "serifI"
+      }
+     ],
+     "pop": true
+    }
+   ],
+   "delays": [
+    0,
+    0.6399999999999991
+   ]
+  },
+  {
+   "start": 9.2,
+   "end": 14.6,
+   "pos": "topo",
+   "linhas": [
+    {
+     "segs": [
+      {
+       "t": "cabelo com química pede mais",
+       "s": "sans"
+      }
+     ]
+    },
+    {
+     "segs": [
+      {
+       "t": "reposição de ",
+       "s": "serif"
+      },
+      {
+       "t": "massa",
+       "s": "serifI"
+      }
+     ]
+    }
+   ],
+   "delays": [
+    0.1,
+    4.08
+   ]
+  },
+  {
+   "start": 19.74,
+   "end": 24.8,
+   "pos": "topo",
+   "align": "left",
+   "linhas": [
+    {
+     "segs": [
+      {
+       "t": "ESSENCIAIS PARA",
+       "s": "caps"
+      }
+     ]
+    },
+    {
+     "segs": [
+      {
+       "t": "resistência",
+       "s": "serifP"
+      }
+     ]
+    },
+    {
+     "segs": [
+      {
+       "t": "elasticidade",
+       "s": "serifP"
+      }
+     ]
+    },
+    {
+     "segs": [
+      {
+       "t": "proteção",
+       "s": "serifP"
+      }
+     ]
+    }
+   ],
+   "delays": [
+    0,
+    2.740000000000002,
+    3.4800000000000004,
+    4.34
+   ]
+  },
+  {
+   "start": 27.3,
+   "end": 31.0,
+   "pos": "topo",
+   "linhas": [
+    {
+     "segs": [
+      {
+       "t": "cada vez mais",
+       "s": "sans"
+      }
+     ]
+    },
+    {
+     "segs": [
+      {
+       "t": "fino",
+       "s": "serifI"
+      },
+      {
+       "t": ", ralo",
+       "s": "serif"
+      }
+     ]
+    }
+   ],
+   "delays": [
+    0,
+    2.259999999999998
+   ]
+  },
+  {
+   "start": 31.3,
+   "end": 34.9,
+   "pos": "topo",
+   "linhas": [
+    {
+     "segs": [
+      {
+       "t": "principalmente nas",
+       "s": "sans"
+      }
+     ]
+    },
+    {
+     "segs": [
+      {
+       "t": "pontas",
+       "s": "serifI"
+      }
+     ],
+     "pop": true
+    }
+   ],
+   "delays": [
+    0,
+    0.9800000000000004
+   ]
+  },
+  {
+   "start": 35.1,
+   "end": 37.3,
+   "pos": "topo",
+   "caixa": "#6E1F2F",
+   "linhas": [
+    {
+     "segs": [
+      {
+       "t": "não adianta só",
+       "s": "sansB"
+      }
+     ]
+    },
+    {
+     "segs": [
+      {
+       "t": "hidratação",
+       "s": "serifI"
+      }
+     ],
+     "pop": true
+    }
+   ],
+   "delays": [
+    0,
+    1.2800000000000011
+   ]
+  },
+  {
+   "start": 43.96,
+   "end": 47.1,
+   "pos": "topo",
+   "linhas": [
+    {
+     "segs": [
+      {
+       "t": "MÁSCARA DE",
+       "s": "caps"
+      }
+     ]
+    },
+    {
+     "segs": [
+      {
+       "t": "Nutri",
+       "s": "serif"
+      }
+     ]
+    },
+    {
+     "segs": [
+      {
+       "t": "Reconstrução",
+       "s": "serifI"
+      }
+     ],
+     "pop": true
+    }
+   ],
+   "delays": [
+    0,
+    0.8599999999999994,
+    1.240000000000002
+   ]
+  },
+  {
+   "start": 52.7,
+   "end": 56.7,
+   "pos": "topo",
+   "linhas": [
+    {
+     "segs": [
+      {
+       "t": "não basta fazer uma vez",
+       "s": "sans"
+      }
+     ]
+    },
+    {
+     "segs": [
+      {
+       "t": "constância",
+       "s": "script"
+      }
+     ],
+     "pop": true
+    }
+   ],
+   "delays": [
+    0,
+    2.9399999999999977
+   ]
+  },
+  {
+   "start": 56.7,
+   "end": 63.7,
+   "pos": "topo",
+   "linhas": [
+    {
+     "segs": [
+      {
+       "t": "MINHA INDICAÇÃO",
+       "s": "caps"
+      }
+     ]
+    },
+    {
+     "segs": [
+      {
+       "t": "Serra Minas",
+       "s": "serifI"
+      }
+     ],
+     "pop": true
+    }
+   ],
+   "delays": [
+    0,
+    3.799999999999997
+   ]
+  },
+  {
+   "start": 63.8,
+   "end": 66.9,
+   "pos": "topo",
+   "linhas": [
+    {
+     "segs": [
+      {
+       "t": "e o cheiro é",
+       "s": "sans"
+      }
+     ]
+    },
+    {
+     "segs": [
+      {
+       "t": "incrível",
+       "s": "serifI"
+      }
+     ],
+     "pop": true
+    }
+   ],
+   "delays": [
+    0,
+    2.740000000000009
+   ]
+  },
+  {
+   "start": 68.2,
+   "end": 70.2,
+   "pos": "topo",
+   "caixa": "#4A2C1F",
+   "linhas": [
+    {
+     "segs": [
+      {
+       "t": "tem cupom de",
+       "s": "sansB"
+      }
+     ]
+    },
+    {
+     "segs": [
+      {
+       "t": "desconto",
+       "s": "serifI"
+      }
+     ],
+     "pop": true
+    },
+    {
+     "segs": [
+      {
+       "t": "no site deles",
+       "s": "sans"
+      }
+     ]
+    }
+   ],
+   "delays": [
+    0,
+    0.5,
+    0.9
+   ]
+  },
+  {
+   "start": 70.5,
+   "end": 73.63,
+   "pos": "topo",
+   "linhas": [
+    {
+     "segs": [
+      {
+       "t": "até a próxima,",
+       "s": "serif"
+      }
+     ]
+    },
+    {
+     "segs": [
+      {
+       "t": "divas",
+       "s": "script"
+      }
+     ],
+     "pop": true
+    }
+   ],
+   "delays": [
+    0.1,
+    1.1800000000000068
+   ]
+  }
+ ]
+}
