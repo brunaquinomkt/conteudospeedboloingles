@@ -1,0 +1,7 @@
+node_modules
+out/*
+!out/previa-estilo.*
+public/video*
+public/*.mp4
+public/*.mov
+.cache

@@ -93,3 +93,12 @@ pasta do projeto:
 python3 -m http.server 8000
 ```
 e acesse `http://localhost:8000`.
+
+## Edição de vídeo (pasta `edicao-video/`)
+Modelo em Remotion para Reels/TikTok (1080×1920, 30 fps), em `edicao-video/src/index.jsx`.
+- Preferências: formato 9:16; palavras-chave com efeito "pop" (pílula vinho, maiúsculas, leve rotação);
+  paleta vinho `#6E1F2F`, marrom `#5B3A29`, creme `#F6EDE3`, nude `#E8D3C0`; trilha suave de "beleza".
+- Títulos: caixa em degradê vinho→marrom, Poppins ExtraBold + subtítulo em Mrs Saint Delafield.
+- Legendas: blocos de até 3 palavras, sincronizadas palavra a palavra (transcrição com faster-whisper).
+- Renderizar: `npx remotion render src/index.jsx Edicao out/video.mp4 --props=props.json --browser-executable=/opt/pw-browsers/chromium`
+- Vídeos brutos e renders não vão para o git (ver `edicao-video/.gitignore`).
