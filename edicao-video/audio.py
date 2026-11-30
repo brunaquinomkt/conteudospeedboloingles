@@ -1,5 +1,5 @@
 """Gera trilha suave (piano elétrico + pad) e efeitos sonoros (pop, whoosh, brilho, ding),
-e mixa tudo com a voz original. Uso: python3 audio.py <video-bruto> <saida.wav>"""
+e mixa tudo com a voz original. Uso: python3 audio.py <video-bruto> <saida.wav> [--sem-trilha]"""
 import json, sys, subprocess
 import numpy as np
 from scipy.io import wavfile
@@ -84,6 +84,7 @@ def salvar(nome, x):
 
 if __name__ == '__main__':
     bruto, saida = sys.argv[1], sys.argv[2]
+    com_trilha = '--sem-trilha' not in sys.argv
     dur = json.load(open('props.json'))['duracao']
     d = 'public/sons'; subprocess.run(['mkdir', '-p', d])
     for nome, fn in [('pop', pop), ('whoosh', whoosh), ('brilho', brilho), ('ding', ding)]:
@@ -104,7 +105,13 @@ if __name__ == '__main__':
         ms = int(s['at'] * 1000)
         filt.append(f"[{i + 2}:a]volume={s['vol'] * 0.55},adelay={ms}|{ms}[s{i}]")
         tags.append(f'[s{i}]')
-    filt.append(f"[voz][musd]{''.join(tags)}amix=inputs={2 + len(tags)}:normalize=0,"
+    if not com_trilha:
+        filt[0] = filt[0].replace(',asplit=2[voz][vozsc]', '[voz]'); filt = filt[:1]
+        ins = ins[:2] + ins[4:]
+        filt[1:] = [f.replace(f'[{i + 2}:a]', f'[{i + 1}:a]') for i, f in enumerate(
+            [f"[{i + 2}:a]volume={s['vol'] * 0.55},adelay={int(s['at'] * 1000)}|{int(s['at'] * 1000)}[s{i}]" for i, s in enumerate(sfx)])]
+    musica = '[musd]' if com_trilha else ''
+    filt.append(f"[voz]{musica}{''.join(tags)}amix=inputs={(2 if com_trilha else 1) + len(tags)}:normalize=0,"
                 f"loudnorm=I=-14:TP=-1.5:LRA=9,atrim=0:{dur}[out]")
     subprocess.run(['ffmpeg', '-v', 'error', '-y', *ins, '-filter_complex', ';'.join(filt),
                     '-map', '[out]', '-ar', '48000', saida], check=True)

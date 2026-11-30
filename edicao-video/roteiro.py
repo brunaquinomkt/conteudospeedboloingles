@@ -88,16 +88,17 @@ blocos = [
         {'segs': [S('incrível', 'serifI')], 'pop': True},
     ], delays=[0, t('incrível') - 63.8]),
     # Cupom (selo marrom)
-    dict(start=t('cupom') - 0.3, end=70.2, pos='topo', caixa=M, linhas=[
+    dict(start=t('cupom') - 0.3, end=70.5, pos='topo', caixa=M, linhas=[
         {'segs': [S('tem cupom de', 'sansB')]},
         {'segs': [S('desconto', 'serifI')], 'pop': True},
-        {'segs': [S('no site deles', 'sans')]},
-    ], delays=[0, 0.5, 0.9]),
+        {'segs': [S('BRUNAQUINO10', 'cupom')], 'pop': True},
+    ], delays=[0, 0.5, 1.0]),
     # Encerramento
     dict(start=70.5, end=DUR, pos='topo', linhas=[
         {'segs': [S('até a próxima,', 'serif')]},
         {'segs': [S('divas', 'script')], 'pop': True},
-    ], delays=[0.1, t('divas') - 70.5]),
+        {'segs': [S('BRUNAQUINO10', 'cupom')]},
+    ], delays=[0.1, t('divas') - 70.5, 0.6]),
 ]
 
 # Efeitos sonoros: whoosh na entrada de cada título, pop nos destaques, brilho/ding em momentos-chave

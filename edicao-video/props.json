@@ -1605,7 +1605,7 @@
   },
   {
    "start": 68.2,
-   "end": 70.2,
+   "end": 70.5,
    "pos": "topo",
    "caixa": "#4A2C1F",
    "linhas": [
@@ -1629,16 +1629,17 @@
     {
      "segs": [
       {
-       "t": "no site deles",
-       "s": "sans"
+       "t": "BRUNAQUINO10",
+       "s": "cupom"
       }
-     ]
+     ],
+     "pop": true
     }
    ],
    "delays": [
     0,
     0.5,
-    0.9
+    1.0
    ]
   },
   {
@@ -1662,11 +1663,20 @@
       }
      ],
      "pop": true
+    },
+    {
+     "segs": [
+      {
+       "t": "BRUNAQUINO10",
+       "s": "cupom"
+      }
+     ]
     }
    ],
    "delays": [
     0.1,
-    1.1800000000000068
+    1.1800000000000068,
+    0.6
    ]
   }
  ]

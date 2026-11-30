@@ -102,7 +102,9 @@ Modelo em Remotion para Reels/TikTok (1080×1920, 30 fps), em `edicao-video/src/
   serifa condensada Instrument Serif (romano + itálico) para destaques, Inter fina para texto de apoio,
   Mrs Saint Delafield (script) como acento, selos marrom/vinho com borda tracejada, granulado sutil.
 - Legendas: Inter 600 creme; palavras-chave crescem em serifa itálica com "pop".
+- Ajustes aprovados: sem correção de cor (tom original do vídeo) e sem trilha sonora (só voz + efeitos).
+  Cupom da Bruna: BRUNAQUINO10 (selo de desconto + fixo no encerramento).
 - Fluxo: `roteiro.py` (títulos, palavras-chave, efeitos) → `props.json`/`sfx.json`; render Remotion;
-  `audio.py <bruto> out/audio.wav` gera trilha + efeitos e mixa com a voz (-14 LUFS, ducking).
+  `audio.py <bruto> out/audio.wav --sem-trilha` gera + efeitos e mixa com a voz (-14 LUFS, ducking).
 - Renderizar: `npx remotion render src/index.jsx Edicao out/video.mp4 --props=props.json --browser-executable=/opt/pw-browsers/chromium`
 - Vídeos brutos e renders não vão para o git (ver `edicao-video/.gitignore`).

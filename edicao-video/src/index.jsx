@@ -96,6 +96,9 @@ const ESTILOS = {
   serifI: {fontFamily: 'Serif', fontStyle: 'italic', fontSize: 150, letterSpacing: -4, lineHeight: 0.86},
   serifP: {fontFamily: 'Serif', fontStyle: 'italic', fontSize: 92, letterSpacing: -2, lineHeight: 0.95},
   script: {fontFamily: 'Script', fontSize: 230, lineHeight: 0.8},
+  cupom: {fontFamily: 'Inter', fontWeight: 700, fontSize: 52, letterSpacing: 4, lineHeight: 1, display: 'inline-block',
+    background: '#F4ECE1', color: '#6E1F2F', padding: '16px 28px', marginTop: 22, borderRadius: 4,
+    outline: '2px dashed #6E1F2F', outlineOffset: -8, textShadow: 'none'},
 };
 
 // Uma linha: segmentos [{t:'texto', s:'serifI'}...]
